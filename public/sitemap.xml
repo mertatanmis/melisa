@@ -44,18 +44,4 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://www.ozdemirlawoffice.com/privacy-policy</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ozdemirlawoffice.com/tr/gizlilik-politikasi"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.ozdemirlawoffice.com/privacy-policy"/>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.ozdemirlawoffice.com/terms-of-service</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ozdemirlawoffice.com/tr/kullanim-kosullari"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.ozdemirlawoffice.com/terms-of-service"/>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
 </urlset>

@@ -11,14 +11,41 @@ import Footer from './components/Footer';
 import { Reveal } from './components/Reveal';
 import WhatsAppButton from './components/WhatsAppButton';
 
+const sectionByPath: Record<string, string> = {
+  about: 'about',
+  contact: 'contact',
+  hizmetler: 'services',
+  iletisim: 'contact',
+  konum: 'location',
+  location: 'location',
+  services: 'services',
+};
+
 function App() {
-  const [language, setLanguage] = useState<Language>(() =>
-    new URLSearchParams(window.location.search).get('lang') === 'tr' ? 'tr' : 'en'
-  );
+  const [language, setLanguage] = useState<Language>(() => {
+    const requestedLanguage = new URLSearchParams(window.location.search).get('lang');
+    if (requestedLanguage === 'en' || requestedLanguage === 'tr') {
+      return requestedLanguage;
+    }
+
+    return window.location.pathname.split('/')[1] === 'tr' ? 'tr' : 'en';
+  });
   const currentContent = content[language];
 
   useEffect(() => {
-    // Update document title based on language
+    const [, firstSegment, secondSegment] = window.location.pathname.split('/');
+    const sectionPath = firstSegment === 'tr' ? secondSegment : firstSegment;
+    const sectionId = window.location.hash.slice(1) || sectionByPath[sectionPath];
+    if (!sectionId) return;
+
+    const frame = window.requestAnimationFrame(() => {
+      document.getElementById(sectionId)?.scrollIntoView();
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = language;
     document.title = language === 'en'
       ? 'OZDEMIR Law Office | Legal Services in Kusadasi'
       : 'ÖZDEMİR Hukuk Bürosu | Kuşadası Hukuk Hizmetleri';

@@ -46,20 +46,6 @@ const routes = {
     tr: '/tr/iletisim',
     changefreq: 'monthly',
     priority: 0.9
-  },
-  legal: {
-    pages: {
-      privacy: {
-        en: '/privacy-policy',
-        tr: '/tr/gizlilik-politikasi'
-      },
-      terms: {
-        en: '/terms-of-service',
-        tr: '/tr/kullanim-kosullari'
-      }
-    },
-    changefreq: 'yearly',
-    priority: 0.3
   }
 };
 
@@ -95,11 +81,6 @@ function generateSitemap() {
       routes.services.changefreq,
       routes.services.priority
     ));
-  });
-
-  // Add legal pages
-  Object.entries(routes.legal.pages).forEach(([_, paths]) => {
-    urls.push(generateUrl(paths, routes.legal.changefreq, routes.legal.priority));
   });
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

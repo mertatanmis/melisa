@@ -2,7 +2,23 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/:section(about|contact|location)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/services/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/tr",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/tr/:section(iletisim|konum)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/tr/hizmetler/:path*",
       "destination": "/index.html"
     }
   ]

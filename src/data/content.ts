@@ -2,7 +2,7 @@ import { LanguageContent } from '../types';
 
 // Constant values that don't change with language
 export const constants = {
-  email: 'info@ozdemirlawoffice.net'
+  email: 'info@ozdemirlawoffice.com'
 };
 
 export const content: Record<string, LanguageContent> = {
@@ -252,7 +252,7 @@ export const content: Record<string, LanguageContent> = {
       emailLabel: 'Email',
       address: 'Hacı Feyzullah Mah. İnönü Bulvarı. Kahramanlar Cd. Öztaş Plaza Kat:3 No:33 OZDEMIR Law Office',
       phone: '+90 506 685 2885',
-      email: 'info@ozdemirlawoffice.net',
+      email: 'info@ozdemirlawoffice.com',
       formName: 'Your Name',
       formEmail: 'Your Email',
       formPhone: 'Your Phone',
@@ -534,7 +534,7 @@ export const content: Record<string, LanguageContent> = {
       emailLabel: 'E-posta',
       address: 'Hacı Feyzullah Mah. İnönü Bulvarı. Kahramanlar Cd. Öztaş Plaza Kat:3 No:33 ÖZDEMİR Hukuk Bürosu',
       phone: '+90 506 685 2885',
-      email: 'info@ozdemirlawoffice.net',
+      email: 'info@ozdemirlawoffice.com',
       formName: 'Adınız',
       formEmail: 'E-posta Adresiniz',
       formPhone: 'Telefon Numaranız',

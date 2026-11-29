@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://ozdemirlawoffice.net/sitemap.xml
+Sitemap: https://www.ozdemirlawoffice.com/sitemap.xml
 
 # Prevent crawling of admin or private areas if they exist
 Disallow: /admin/
